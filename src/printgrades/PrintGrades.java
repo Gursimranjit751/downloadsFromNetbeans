@@ -15,7 +15,9 @@ import java.util.Scanner;
  * then print the grade details. 
  * @author srinivsi 
  */
-
+enum Grade {
+    A, B, C, D, F;
+}
 public class PrintGrades {
 
     /**
@@ -23,11 +25,12 @@ public class PrintGrades {
      */
     public static void main(String[] args) 
       {
-    Scanner in =new Scanner(System.in);
-    System.out.println("Enter the student grade code (a+,a,b+,c) in string");
-    String code = in.next();
-    Grades t= new Grades();
-    t.gradeDetail(code); 
+    System.out.println("All Grades:");
+
+        // Print all grade names using enum
+        for (Grade g : Grade.values()) {
+            System.out.println(g);
+        }
     }  // TODO code application logic here
     
    
